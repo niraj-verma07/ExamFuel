@@ -1,27 +1,27 @@
 [
   {
     "subjectName": "Mathematics Notes",
-    "uploadedBy": "Niraj Sharma",
+    "uploadedBy": "Niraj Kumar Verma",
     "uploadDate": "2025-04-02",
     "fileLink": "https://drive.google.com/file/d/1a2b3c4d5e6f7g8h9/view",
     "description": "Complete notes on calculus, algebra, and geometry with solved examples."
   },
   {
-    "subjectName": "Physics Notes",
-    "uploadedBy": "Amisha Rathore",
+    "subjectName": "Data Structures Notes",
+    "uploadedBy": "sagar kumar",
     "uploadDate": "2025-04-05",
     "fileLink": "https://drive.google.com/file/d/9z8y7x6w5v4u3t2s1/view",
-    "description": "Covers mechanics, thermodynamics, and modern physics topics with diagrams."
+    "description": "All important data structures including arrays, linked lists, stacks, and queues."
   },
   {
-    "subjectName": "Chemistry Notes",
+    "subjectName": "Computer Networks Notes",
     "uploadedBy": "Aditya Mehta",
     "uploadDate": "2025-04-09",
     "fileLink": "https://drive.google.com/file/d/2h3g4f5d6e7j8k9l0/view",
-    "description": "Detailed chemical equations and periodic table notes for board exams."
+    "description": "Covers OSI model, TCP/IP, and network protocols."
   },
   {
-    "subjectName": "Computer Science Notes",
+    "subjectName": "C-Programming Notes",
     "uploadedBy": "Priya Singh",
     "uploadDate": "2025-04-15",
     "fileLink": "https://drive.google.com/file/d/3x4y5z6a7b8c9d0e1/view",
@@ -29,14 +29,14 @@
   },
   {
     "subjectName": "English Communication Notes",
-    "uploadedBy": "Rahul Verma",
+    "uploadedBy": "Niraj Kumar Verma",
     "uploadDate": "2025-04-20",
     "fileLink": "https://drive.google.com/file/d/7q8w9e1r2t3y4u5i6/view",
     "description": "Grammar, vocabulary, and essay writing notes for communication skills."
   },
   {
     "subjectName": "Operating Systems Notes",
-    "uploadedBy": "Niraj Sharma",
+    "uploadedBy": "soumya singhania",
     "uploadDate": "2025-05-01",
     "fileLink": "https://drive.google.com/file/d/4f5g6h7j8k9l0m1n2/view",
     "description": "Covers processes, threads, scheduling, and memory management concepts."
