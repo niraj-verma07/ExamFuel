@@ -3,29 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>StudyHub - Your Ultimate Study Resource Hub</title>
+    <title>ExamFuel - Your Ultimate Study Resource Hub</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-      html {
-        scroll-behavior: smooth;
-      }
-      .navbar {
-        transition: all 0.4s ease;
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-      }
-      .scrolled {
-        background-color: rgba(255, 255, 255, 0.8);
-        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
-        backdrop-filter: blur(15px);
-      }
-.hero1{
-    height: 70px;
-    width: 100%;
-    background-color: white;
-}
-      
-    </style>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body class="bg-gradient-to-r from-purple-700 to-indigo-600 text-white">
     <!-- Navbar -->
@@ -34,23 +14,24 @@
       class="navbar fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 md:px-20 py-4 bg-white/20"
     >
       <div class="flex items-center space-x-2">
+        <img src="logo.png" alt="" class="rounded-full" width="50px" />
         <span class="text-2xl text-purple-700 font-bold"
-          >📘 Study<span class="text-indigo-600">Hub</span></span
+          >Exam<span class="text-indigo-600">Fuel</span></span
         >
       </div>
 
       <div class="hidden md:flex space-x-8 text-gray-800 font-medium">
-        <a href="#" class="hover:text-indigo-600 transition">Home</a>
-        <a href="#" class="hover:text-indigo-600 transition">Previous Year</a>
-        <a href="#" class="hover:text-indigo-600 transition">Notes</a>
-        <a href="#" class="hover:text-indigo-600 transition">Upload</a>
+        <a href="./index.html" class="hover:text-indigo-600 transition">Home</a>
+        <a href="./Previous/index.html" class="hover:text-indigo-600 transition"
+          >Previous Year Paper</a
+        >
+        <a href="./Notes/index.html" class="hover:text-indigo-600 transition"
+          >Notes</a
+        >
+        <a href="./Upload/upload.html" class="hover:text-indigo-600 transition"
+          >Upload</a
+        >
       </div>
-
-      <button
-        class="hidden md:block bg-indigo-700 hover:bg-indigo-800 text-white px-4 py-2 rounded-md font-semibold transition"
-      >
-        Get Started
-      </button>
 
       <!-- Mobile Menu Button -->
       <button id="menu-btn" class="md:hidden text-gray-800 text-2xl">☰</button>
@@ -71,7 +52,8 @@
     <div class="hero1"></div>
 
     <!-- Hero Section -->
-    <section id="hero"
+    <section
+      id="hero"
       class="pt-28 flex flex-col md:flex-row items-center justify-between px-6 md:px-20 py-16"
     >
       <div class="md:w-1/2 space-y-6">
@@ -90,12 +72,12 @@
           <button
             class="bg-purple-500 hover:bg-purple-600 text-white px-6 py-3 rounded-md font-medium transition"
           >
-            Explore Resources →
+            <a href="./Previous/index.html">Explore Resources →</a>
           </button>
           <button
             class="bg-white text-purple-600 hover:bg-gray-100 px-6 py-3 rounded-md font-medium transition"
           >
-            Contribute
+            <a href="./Upload/upload.html">Contribute</a>
           </button>
         </div>
       </div>
@@ -201,10 +183,10 @@
       class="bg-gray-50 text-gray-900 py-20 px-6 md:px-20 text-center"
     >
       <h2 class="text-4xl font-extrabold text-indigo-900 mb-6">
-        About StudyHub
+        About ExamFuel
       </h2>
       <p class="max-w-3xl mx-auto text-gray-600 text-lg leading-relaxed">
-        StudyHub is designed to empower students by providing access to quality
+        ExamFuel is designed to empower students by providing access to quality
         learning materials — including previous year papers, curated study
         notes, and resources from peers across the country. We believe that
         collaboration and access to the right content can help every learner
@@ -263,7 +245,7 @@
             class="bg-white p-8 rounded-xl shadow hover:shadow-lg transition"
           >
             <p class="text-gray-600 italic mb-4">
-              “StudyHub helped me revise all my subjects efficiently. The
+              “ExamFuel helped me revise all my subjects efficiently. The
               previous year papers were a lifesaver!”
             </p>
             <h4 class="font-bold text-indigo-700">– Aditi Sharma</h4>
@@ -295,7 +277,7 @@
       class="bg-gradient-to-r from-purple-700 to-indigo-700 py-20 text-center"
     >
       <h2 class="text-4xl font-bold mb-6">
-        Join the StudyHub Community Today!
+        Join the ExamFuel Community Today!
       </h2>
       <p class="text-lg text-gray-200 mb-8">
         Start learning smarter, not harder — explore, share, and succeed
@@ -304,7 +286,7 @@
       <button
         class="bg-white text-purple-700 font-semibold px-8 py-3 rounded-md hover:bg-gray-100 transition"
       >
-        <a href="#" class="hover:text-indigo-600 transition"
+        <a href="./Previous/index.html" class="hover:text-indigo-600 transition"
           >Previous Year Questions →</a
         >
       </button>
@@ -312,7 +294,9 @@
       <button
         class="bg-white text-purple-700 font-semibold px-8 py-3 rounded-md hover:bg-gray-100 transition"
       >
-        <a href="#" class="hover:text-indigo-600 transition">Notes →</a>
+        <a href="./Notes/index.html" class="hover:text-indigo-600 transition"
+          >Notes →</a
+        >
       </button>
     </section>
 
@@ -321,9 +305,9 @@
       <div class="max-w-7xl mx-auto px-6 md:px-12 grid md:grid-cols-4 gap-12">
         <!-- About -->
         <div>
-          <h3 class="text-white text-xl font-semibold mb-4">About StudyHub</h3>
+          <h3 class="text-white text-xl font-semibold mb-4">About ExamFuel</h3>
           <p class="text-gray-400 text-sm">
-            StudyHub is your one-stop platform for quality notes, question
+            ExamFuel is your one-stop platform for quality notes, question
             papers, and academic collaboration. Learn, share, and grow with a
             community of passionate learners.
           </p>
@@ -334,7 +318,9 @@
           <h3 class="text-white text-xl font-semibold mb-4">Quick Links</h3>
           <ul class="space-y-2 text-sm">
             <li>
-              <a href="#" class="hover:text-indigo-400 transition">Home</a>
+              <a href="index.html" class="hover:text-indigo-400 transition"
+                >Home</a
+              >
             </li>
             <li>
               <a href="#about" class="hover:text-indigo-400 transition"
@@ -342,12 +328,9 @@
               >
             </li>
             <li>
-              <a href="#subjects" class="hover:text-indigo-400 transition"
-                >Subjects</a
-              >
-            </li>
-            <li>
-              <a href="#notes" class="hover:text-indigo-400 transition"
+              <a
+                href="./Notes/index.html"
+                class="hover:text-indigo-400 transition"
                 >Notes</a
               >
             </li>
@@ -359,17 +342,23 @@
           <h3 class="text-white text-xl font-semibold mb-4">Resources</h3>
           <ul class="space-y-2 text-sm">
             <li>
-              <a href="#" class="hover:text-indigo-400 transition"
+              <a
+                href="./Previous/index.html"
+                class="hover:text-indigo-400 transition"
                 >Previous Year Papers</a
               >
             </li>
             <li>
-              <a href="#" class="hover:text-indigo-400 transition"
+              <a
+                href="./Notes/index.html"
+                class="hover:text-indigo-400 transition"
                 >Study Notes</a
               >
             </li>
             <li>
-              <a href="#" class="hover:text-indigo-400 transition"
+              <a
+                href="./Upload/upload.html"
+                class="hover:text-indigo-400 transition"
                 >Upload Notes</a
               >
             </li>
@@ -379,7 +368,7 @@
         <!-- Contact -->
         <div>
           <h3 class="text-white text-xl font-semibold mb-4">Contact Us</h3>
-          <p class="text-gray-400 text-sm mb-2">📧 support@studyhub.com</p>
+          <p class="text-gray-400 text-sm mb-2">📧 support@ExamFuel.com</p>
           <p class="text-gray-400 text-sm mb-4">📍 Giridh, Jharkhand</p>
         </div>
       </div>
@@ -387,27 +376,10 @@
       <div
         class="border-t border-gray-700 mt-10 pt-6 text-center text-sm text-gray-500"
       >
-        © 2025 StudyHub. All rights reserved. | Built with ❤️ by Niraj & Sagar
+        © 2025 ExamFuel. All rights reserved. | Built with ❤️ by Niraj & Sagar
       </div>
     </footer>
 
-    <!-- JS -->
-    <script>
-      const menuBtn = document.getElementById("menu-btn");
-      const mobileMenu = document.getElementById("mobile-menu");
-      const navbar = document.getElementById("navbar");
-
-      menuBtn.addEventListener("click", () => {
-        mobileMenu.classList.toggle("hidden");
-      });
-
-      window.addEventListener("scroll", () => {
-        if (window.scrollY > 60) {
-          navbar.classList.add("scrolled");
-        } else {
-          navbar.classList.remove("scrolled");
-        }
-      });
-    </script>
+    <script src="script.js"></script>
   </body>
 </html>

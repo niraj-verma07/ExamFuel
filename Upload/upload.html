@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyHub | Upload Resource</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gray-50 text-gray-900 min-h-screen flex flex-col items-center p-6">
+
+  <!-- Header -->
+  <section class="text-center mt-10">
+    <h2 class="text-4xl font-bold text-gray-800">Share Your Resources</h2>
+    <p class="text-gray-500 mt-2 text-lg">
+      Help fellow students by uploading your notes and question papers
+    </p>
+  </section>
+
+  <!-- Resource Type Cards -->
+  <div class="mt-10 grid sm:grid-cols-2 gap-6">
+    <div class="bg-white shadow-md border rounded-2xl p-6 flex flex-col items-center hover:shadow-lg transition">
+      <i class="ri-file-list-3-line text-indigo-600 text-4xl mb-3"></i>
+      <h3 class="text-xl font-semibold">Previous Year Papers</h3>
+      <p class="text-gray-500 text-sm mt-1 text-center">Upload question papers from previous exams</p>
+    </div>
+
+    <div class="bg-white shadow-md border rounded-2xl p-6 flex flex-col items-center hover:shadow-lg transition">
+      <i class="ri-book-open-line text-indigo-600 text-4xl mb-3"></i>
+      <h3 class="text-xl font-semibold">Study Notes</h3>
+      <p class="text-gray-500 text-sm mt-1 text-center">Share your comprehensive study materials</p>
+    </div>
+  </div>
+
+  <!-- Upload Form -->
+  <form id="uploadForm"
+    class="bg-white shadow-md border rounded-2xl mt-10 w-full max-w-2xl p-8 space-y-5">
+    <h3 class="text-xl font-semibold mb-2">Upload Form</h3>
+    <p class="text-gray-500 text-sm mb-6">Fill in the details below to upload your resource</p>
+
+    <!-- Resource Type -->
+    <div>
+      <label class="block text-gray-700 font-medium mb-1">Resource Type</label>
+      <select id="resourceType" required
+        class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+        <option value="">Select type</option>
+        <option value="Previous Year Paper">Previous Year Paper</option>
+        <option value="Notes">Study Notes</option>
+      </select>
+    </div>
+
+    <!-- Subject (User Input) -->
+    <div>
+      <label class="block text-gray-700 font-medium mb-1">Subject</label>
+      <input type="text" id="subject" required placeholder="Enter subject name (e.g. Physics, Mathematics)"
+        class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+    </div>
+
+    <!-- Title -->
+    <div>
+      <label class="block text-gray-700 font-medium mb-1">Title</label>
+      <input type="text" id="title" required placeholder="e.g. Mathematics Final Exam 2025"
+        class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+    </div>
+
+    <!-- Description -->
+    <div>
+      <label class="block text-gray-700 font-medium mb-1">Description</label>
+      <textarea id="description" rows="4" placeholder="Add any additional details about this resource..."
+        class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 focus:outline-none"></textarea>
+    </div>
+
+    <!-- File Upload -->
+    <div id="uploadBox"
+      class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center hover:border-indigo-500 transition cursor-pointer">
+      <i class="ri-upload-cloud-2-line text-3xl text-indigo-600 mb-2"></i>
+      <p class="text-gray-600" id="uploadText">Click to upload or drag and drop</p>
+      <p class="text-sm text-gray-400 mt-1">PDF, DOC only (max 10MB)</p>
+      <input type="file" id="fileUpload" accept=".pdf,.doc" class="hidden" required />
+      <p id="fileName" class="text-sm text-green-600 font-medium mt-3 hidden"></p>
+    </div>
+
+    <!-- Upload Button -->
+    <button type="submit"
+      class="w-full bg-indigo-700 text-white py-3 rounded-lg flex justify-center items-center gap-2 hover:bg-indigo-800 transition">
+      <i class="ri-upload-line"></i> Upload Resource
+    </button>
+  </form>
+
+  <!-- Toast Message -->
+  <div id="toast"
+    class="fixed bottom-6 right-6 bg-green-600 text-white px-6 py-3 rounded-lg shadow-lg hidden transition transform">
+    ✅ We will review and upload your resource within 24 hours.
+  </div>
+
+  <script src="upload.js"></script>
+</body>
+
+</html>
