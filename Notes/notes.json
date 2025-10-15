@@ -3,42 +3,90 @@
     "subjectName": "Mathematics Notes",
     "uploadedBy": "Niraj Sharma",
     "uploadDate": "2025-04-02",
+    "branch": "BCA",
+    "semester": "2nd",
     "fileLink": "https://drive.google.com/file/d/1a2b3c4d5e6f7g8h9/view",
-    "description": "Complete notes on calculus, algebra, and geometry with solved examples."
+    "description": "Complete notes on calculus, algebra, and geometry with solved examples and formulas."
   },
   {
-    "subjectName": "Physics Notes",
-    "uploadedBy": "Amisha Rathore",
-    "uploadDate": "2025-04-05",
-    "fileLink": "https://drive.google.com/file/d/9z8y7x6w5v4u3t2s1/view",
-    "description": "Covers mechanics, thermodynamics, and modern physics topics with diagrams."
+    "subjectName": "Web Development Notes",
+    "uploadedBy": "Riya Kumari",
+    "uploadDate": "2025-03-22",
+    "branch": "BCA",
+    "semester": "5th",
+    "fileLink": "https://drive.google.com/file/d/2b3c4d5e6f7g8h9i0/view",
+    "description": "Detailed HTML, CSS, and JavaScript notes with responsive design and mini projects."
   },
   {
-    "subjectName": "Chemistry Notes",
-    "uploadedBy": "Aditya Mehta",
-    "uploadDate": "2025-04-09",
-    "fileLink": "https://drive.google.com/file/d/2h3g4f5d6e7j8k9l0/view",
-    "description": "Detailed chemical equations and periodic table notes for board exams."
+    "subjectName": "Python Programming Notes",
+    "uploadedBy": "Amit Yadav",
+    "uploadDate": "2025-02-11",
+    "branch": "BCA",
+    "semester": "3rd",
+    "fileLink": "https://drive.google.com/file/d/3c4d5e6f7g8h9i0j1/view",
+    "description": "Complete Python basics to OOPs concepts with examples and exercises."
   },
   {
-    "subjectName": "Computer Science Notes",
+    "subjectName": "C Programming Notes",
+    "uploadedBy": "Rohan Gupta",
+    "uploadDate": "2025-01-19",
+    "branch": "BCA",
+    "semester": "1st",
+    "fileLink": "https://drive.google.com/file/d/4d5e6f7g8h9i0j1k2/view",
+    "description": "C fundamentals, loops, functions, arrays, pointers, and file handling explained simply."
+  },
+  {
+    "subjectName": "Database Management System Notes",
     "uploadedBy": "Priya Singh",
-    "uploadDate": "2025-04-15",
-    "fileLink": "https://drive.google.com/file/d/3x4y5z6a7b8c9d0e1/view",
-    "description": "Covers C programming, data structures, and algorithm basics."
+    "uploadDate": "2025-03-08",
+    "branch": "BCA",
+    "semester": "3rd",
+    "fileLink": "https://drive.google.com/file/d/5e6f7g8h9i0j1k2l3/view",
+    "description": "Covers ER diagrams, normalization, SQL queries, and relational models in detail."
   },
   {
-    "subjectName": "English Communication Notes",
-    "uploadedBy": "Rahul Verma",
-    "uploadDate": "2025-04-20",
-    "fileLink": "https://drive.google.com/file/d/7q8w9e1r2t3y4u5i6/view",
-    "description": "Grammar, vocabulary, and essay writing notes for communication skills."
+    "subjectName": "Operating System Notes",
+    "uploadedBy": "Aman Raj",
+    "uploadDate": "2025-02-05",
+    "branch": "BCA",
+    "semester": "3rd",
+    "fileLink": "https://drive.google.com/file/d/6f7g8h9i0j1k2l3m4/view",
+    "description": "Processes, threads, scheduling algorithms, memory management, and file systems covered."
   },
   {
-    "subjectName": "Operating Systems Notes",
-    "uploadedBy": "Niraj Sharma",
-    "uploadDate": "2025-05-01",
-    "fileLink": "https://drive.google.com/file/d/4f5g6h7j8k9l0m1n2/view",
-    "description": "Covers processes, threads, scheduling, and memory management concepts."
+    "subjectName": "Java Programming Notes",
+    "uploadedBy": "Niraj Kumar Verma",
+    "uploadDate": "2025-04-10",
+    "branch": "BCA",
+    "semester": "4th",
+    "fileLink": "https://drive.google.com/file/d/7g8h9i0j1k2l3m4n5/view",
+    "description": "Core Java concepts including OOPs, inheritance, polymorphism, and exception handling."
+  },
+  {
+    "subjectName": "Computer Networks Notes",
+    "uploadedBy": "Ritika Sharma",
+    "uploadDate": "2025-03-28",
+    "branch": "BCA",
+    "semester": "4th",
+    "fileLink": "https://drive.google.com/file/d/8h9i0j1k2l3m4n5o6/view",
+    "description": "OSI model, TCP/IP, protocols, and data communication concepts clearly explained."
+  },
+  {
+    "subjectName": "Artificial Intelligence Notes",
+    "uploadedBy": "Harshita Mishra",
+    "uploadDate": "2025-05-16",
+    "branch": "BCA",
+    "semester": "6th",
+    "fileLink": "https://drive.google.com/file/d/9i0j1k2l3m4n5o6p7/view",
+    "description": "Machine learning basics, neural networks, and AI problem-solving strategies explained simply."
+  },
+  {
+    "subjectName": "Cloud Computing Notes",
+    "uploadedBy": "Sakshi Mehta",
+    "uploadDate": "2025-06-04",
+    "branch": "BCA",
+    "semester": "6th",
+    "fileLink": "https://drive.google.com/file/d/0j1k2l3m4n5o6p7q8/view",
+    "description": "Explains virtualization, IaaS, PaaS, SaaS, and major cloud service providers in detail."
   }
 ]
