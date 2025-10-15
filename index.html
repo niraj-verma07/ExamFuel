@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>ExamFuel - Your Ultimate Study Resource Hub</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body class="bg-gradient-to-r from-purple-700 to-indigo-600 text-white">
@@ -35,6 +39,11 @@
           >Notes</a
         >
         <a
+          href="/About/index.html"
+          class="py-2 hover:text-indigo-600 transition"
+          >About Us</a
+        >
+        <a
           href="/Upload/upload.html"
           class="bg-indigo-700 text-white px-5 py-2 rounded-lg hover:bg-indigo-800"
           >Upload</a
@@ -42,9 +51,9 @@
 
         <a
           href="#"
-          class="bg-red-700 px-5 py-2 rounded-full hover:bg-indigo-800 text-white"
+          class="bg-red-700 px-5 py-2 rounded-full hover:bg-red-800 text-white"
         >
-          <i class="ri-logout-box-r-line"></i>
+          <i class="ri-logout-box-r-line text-white"></i>
         </a>
       </div>
 
@@ -68,19 +77,45 @@
       <a href="/Notes/index.html" class="py-2 hover:text-indigo-600 transition"
         >Notes</a
       >
+      <a href="/About/index.html" class="py-2 hover:text-indigo-600 transition"
+        >About Us</a
+      >
       <a
         href="/Upload/upload.html"
-        class="bg-indigo-700 text-white px-5 py-2 rounded-lg hover:bg-indigo-800"
+        class="bg-indigo-700 text-white px-5 py-2 rounded-lg hover:bg-indigo-800 w-fit"
         >Upload</a
       >
+
+      <a
+        href="#"
+        class="bg-red-700 px-5 py-2 rounded-full hover:bg-red-800 text-white w-fit"
+      >
+        <i class="ri-logout-box-r-line text-white"></i>
+      </a>
     </div>
 
     <!-- Hero Section -->
 
     <div class="h-20 w-full bg-gray-50"></div>
 
+    <!-- Marquee Announcement -->
+    <div
+      class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-3 overflow-hidden relative"
+    >
+      <marquee
+        behavior="scroll"
+        direction="left"
+        scrollamount="10"
+        onmouseover="this.stop();"
+        onmouseout="this.start();"
+        class="text-lg font-semibold tracking-wide"
+      >
+        🚀 New Full Stack Course Launched By Sagar — Learn Frontend, Backend,
+        and Database Integration with Hands-on Projects!
+      </marquee>
+    </div>
+
     <section
-      id="hero"
       class="pt-20 pb-20 flex flex-col md:flex-row items-center justify-between px-6 md:px-20 py-16"
     >
       <div class="md:w-1/2 space-y-6">
@@ -88,6 +123,7 @@
           Your Ultimate Study <br />
           Resource Hub
         </h1>
+        <h2 id="typingText" class="text-2xl font-bold"></h2>
         <p class="text-lg text-gray-200">
           Access previous year questions, comprehensive notes, and study
           materials for all subjects in one place.
@@ -111,9 +147,9 @@
 
       <div class="md:w-1/2 mt-10 md:mt-0 flex justify-center">
         <img
-          src="/Assests/hero.png"
+          src="/Assests/hero.jpg"
           alt="Education Illustration"
-          class="rounded-2xl shadow-2xl w-96"
+          class="rounded-2xl shadow-2xl w-full max-w-lg"
         />
       </div>
     </section>
@@ -164,7 +200,9 @@
               Access comprehensive collection of past exam papers across all
               subjects.
             </p>
-            <a href="#" class="text-indigo-700 font-medium hover:underline"
+            <a
+              href="/Previous/index.html"
+              class="text-indigo-700 font-medium hover:underline"
               >Learn More →</a
             >
           </div>
@@ -180,7 +218,9 @@
             <p class="text-gray-600 mb-4">
               Detailed notes curated by top students to help you excel.
             </p>
-            <a href="#" class="text-indigo-700 font-medium hover:underline"
+            <a
+              href="/Notes/index.html"
+              class="text-indigo-700 font-medium hover:underline"
               >Learn More →</a
             >
           </div>
@@ -196,7 +236,9 @@
             <p class="text-gray-600 mb-4">
               Share your notes and help fellow students succeed.
             </p>
-            <a href="#" class="text-indigo-700 font-medium hover:underline"
+            <a
+              href="/Upload/upload.html"
+              class="text-indigo-700 font-medium hover:underline"
               >Learn More →</a
             >
           </div>
@@ -219,6 +261,11 @@
         collaboration and access to the right content can help every learner
         achieve academic excellence.
       </p>
+      <a
+        href="/About/index.html"
+        class="text-indigo-700 font-medium hover:underline"
+        >See More →</a
+      >
     </section>
 
     <!-- Subjects Section -->
@@ -312,7 +359,7 @@
         together.
       </p>
       <button
-        class="bg-white text-purple-700 font-semibold px-8 py-3 rounded-md hover:bg-gray-100 transition"
+        class="bg-white text-purple-700 font-semibold px-8 py-3 rounded-md hover:bg-gray-100 transition mb-3"
       >
         <a href="./Previous/index.html" class="hover:text-indigo-600 transition"
           >Previous Year Questions →</a
@@ -346,18 +393,20 @@
           <h3 class="text-white text-xl font-semibold mb-4">Quick Links</h3>
           <ul class="space-y-2 text-sm">
             <li>
-              <a href="index.html" class="hover:text-indigo-400 transition"
+              <a href="/index.html" class="hover:text-indigo-400 transition"
                 >Home</a
               >
             </li>
             <li>
-              <a href="#about" class="hover:text-indigo-400 transition"
+              <a
+                href="/About/index.html"
+                class="hover:text-indigo-400 transition"
                 >About</a
               >
             </li>
             <li>
               <a
-                href="./Notes/index.html"
+                href="/Notes/index.html"
                 class="hover:text-indigo-400 transition"
                 >Notes</a
               >
@@ -371,21 +420,21 @@
           <ul class="space-y-2 text-sm">
             <li>
               <a
-                href="./Previous/index.html"
+                href="/Previous/index.html"
                 class="hover:text-indigo-400 transition"
                 >Previous Year Papers</a
               >
             </li>
             <li>
               <a
-                href="./Notes/index.html"
+                href="/Notes/index.html"
                 class="hover:text-indigo-400 transition"
                 >Study Notes</a
               >
             </li>
             <li>
               <a
-                href="./Upload/upload.html"
+                href="/Upload/upload.html"
                 class="hover:text-indigo-400 transition"
                 >Upload Notes</a
               >
@@ -396,7 +445,7 @@
         <!-- Contact -->
         <div>
           <h3 class="text-white text-xl font-semibold mb-4">Contact Us</h3>
-          <p class="text-gray-400 text-sm mb-2">📧 support@ExamFuel.com</p>
+          <p class="text-gray-400 text-sm mb-2">📧 examfuel@gmail.com</p>
           <p class="text-gray-400 text-sm mb-4">📍 Giridh, Jharkhand</p>
         </div>
       </div>

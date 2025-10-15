@@ -15,8 +15,6 @@ window.addEventListener("scroll", () => {
   }
 });
 
-
-
 document.addEventListener("DOMContentLoaded", async () => {
   const container = document.getElementById("papers-container");
   const searchInput = document.getElementById("searchInput");
@@ -49,7 +47,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         <p class="text-sm text-gray-500 mb-1"><i class="ri-calendar-line mr-1"></i> Uploaded: ${item.dateOfUpload}</p>
         <p class="text-sm text-gray-500 mb-1"><i class="ri-calendar-line mr-1"></i> Session: ${item.session}</p>
         <p class="text-sm text-gray-500 mb-1"><i class="ri-book-mark-line mr-1"></i> Branch: ${item.branch}</p>
-        <p class="text-sm text-gray-500 mb-1"><i class="ri-stack-line mr-1"></i> Semester: ${item.semester}</p>
+        <p class="text-sm text-gray-500 mb-1"><i class="ri-stack-line mr-1"></i> College / University: ${item.college}</p>
         <p class="text-sm text-gray-500 mb-4"><i class="ri-user-line mr-1"></i> Uploaded by: ${item.uploadedBy}</p>
 
         <a href="${item.fileLink}" target="_blank"
@@ -73,7 +71,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       const filtered = papersData.filter(
         (item) =>
           item.subjectName.toLowerCase().includes(query) ||
-          item.semester.toLowerCase().includes(query) ||
+          item.college.toLowerCase().includes(query) ||
           item.session.toLowerCase().includes(query) ||
           item.branch.toLowerCase().includes(query) ||
           item.uploadedBy.toLowerCase().includes(query)

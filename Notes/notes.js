@@ -66,9 +66,6 @@ document.addEventListener("DOMContentLoaded", async () => {
         <p class="text-sm text-gray-500 mb-1"><i class="ri-book-mark-line mr-1"></i> Branch: ${
           note.branch
         }</p>
-        <p class="text-sm text-gray-500 mb-1"><i class="ri-stack-line mr-1"></i> Semester: ${
-          note.semester
-        }</p>
         <p class="text-sm text-gray-500 mb-4"><i class="ri-user-line mr-1"></i> Uploaded by: ${
           note.uploadedBy
         }</p>
@@ -95,10 +92,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     const filteredNotes = allNotes.filter(
       (note) =>
         note.subjectName.toLowerCase().includes(query) ||
-        note.semester.toLowerCase().includes(query) ||
         note.branch.toLowerCase().includes(query) ||
-        note.uploadedBy.toLowerCase().includes(query) ||
-        note.uploadDate.toLowerCase().includes(query)
+        note.uploadedBy.toLowerCase().includes(query)
     );
     displayNotes(filteredNotes);
   });

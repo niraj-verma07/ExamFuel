@@ -4,7 +4,7 @@
     "dateOfUpload": "2025-03-10",
     "session": "2020-21",
     "branch": "BCA",
-    "semester": "2nd",
+    "college": "SIT",
     "fileLink": "https://drive.google.com/file/d/1a2b3c4d5e6f7g8h9/view",
     "uploadedBy": "Niraj Kumar Verma"
   },
@@ -13,7 +13,7 @@
     "dateOfUpload": "2025-02-05",
     "session": "2021-22",
     "branch": "BCA",
-    "semester": "4th",
+    "college": "SIT",
     "fileLink": "https://drive.google.com/file/d/2b3c4d5e6f7g8h9i0/view",
     "uploadedBy": "Riya Sharma"
   },
@@ -22,7 +22,7 @@
     "dateOfUpload": "2024-12-21",
     "session": "2019-20",
     "branch": "BCA",
-    "semester": "3rd",
+    "college": "SIT",
     "fileLink": "https://drive.google.com/file/d/3c4d5e6f7g8h9i0j1/view",
     "uploadedBy": "Amit Yadav"
   },
@@ -31,7 +31,7 @@
     "dateOfUpload": "2025-01-17",
     "session": "2020-21",
     "branch": "BCA",
-    "semester": "3rd",
+    "college": "SIT",
     "fileLink": "https://drive.google.com/file/d/4d5e6f7g8h9i0j1k2/view",
     "uploadedBy": "Priya Singh"
   },
@@ -40,97 +40,17 @@
     "dateOfUpload": "2025-04-02",
     "session": "2022-23",
     "branch": "BCA",
-    "semester": "5th",
+    "college": "SIT",
     "fileLink": "https://drive.google.com/file/d/5e6f7g8h9i0j1k2l3/view",
     "uploadedBy": "Niraj Kumar Verma"
   },
-  {
-    "subjectName": "C Programming",
-    "dateOfUpload": "2024-09-11",
-    "session": "2019-20",
-    "branch": "BCA",
-    "semester": "1st",
-    "fileLink": "https://drive.google.com/file/d/6f7g8h9i0j1k2l3m4/view",
-    "uploadedBy": "Rohan Gupta"
-  },
-  {
-    "subjectName": "Python Programming",
-    "dateOfUpload": "2025-02-28",
-    "session": "2021-22",
-    "branch": "BCA",
-    "semester": "2nd",
-    "fileLink": "https://drive.google.com/file/d/7g8h9i0j1k2l3m4n5/view",
-    "uploadedBy": "Neha Kumari"
-  },
-  {
-    "subjectName": "Software Engineering",
-    "dateOfUpload": "2025-03-19",
-    "session": "2020-21",
-    "branch": "BCA",
-    "semester": "4th",
-    "fileLink": "https://drive.google.com/file/d/8h9i0j1k2l3m4n5o6/view",
-    "uploadedBy": "Aman Raj"
-  },
-  {
-    "subjectName": "Java Programming",
-    "dateOfUpload": "2024-11-13",
-    "session": "2022-23",
-    "branch": "BCA",
-    "semester": "3rd",
-    "fileLink": "https://drive.google.com/file/d/9i0j1k2l3m4n5o6p7/view",
-    "uploadedBy": "Niraj Kumar Verma"
-  },
-  {
-    "subjectName": "Artificial Intelligence",
-    "dateOfUpload": "2025-05-22",
-    "session": "2023-24",
-    "branch": "BCA",
-    "semester": "6th",
-    "fileLink": "https://drive.google.com/file/d/0j1k2l3m4n5o6p7q8/view",
-    "uploadedBy": "Harshita Mishra"
-  },
-  {
-    "subjectName": "Computer Architecture",
-    "dateOfUpload": "2024-08-09",
-    "session": "2020-21",
-    "branch": "BCA",
-    "semester": "2nd",
-    "fileLink": "https://drive.google.com/file/d/1k2l3m4n5o6p7q8r9/view",
-    "uploadedBy": "Arjun Patel"
-  },
-  {
-    "subjectName": "Discrete Mathematics",
-    "dateOfUpload": "2025-03-05",
-    "session": "2021-22",
-    "branch": "BCA",
-    "semester": "1st",
-    "fileLink": "https://drive.google.com/file/d/2l3m4n5o6p7q8r9s0/view",
-    "uploadedBy": "Niraj Kumar Verma"
-  },
-  {
-    "subjectName": "Cloud Computing",
-    "dateOfUpload": "2025-06-30",
-    "session": "2023-24",
-    "branch": "BCA",
-    "semester": "6th",
-    "fileLink": "https://drive.google.com/file/d/3m4n5o6p7q8r9s0t1/view",
-    "uploadedBy": "Ritika Sharma"
-  },
-  {
-    "subjectName": "Machine Learning",
-    "dateOfUpload": "2025-07-15",
-    "session": "2023-24",
-    "branch": "BCA",
-    "semester": "6th",
-    "fileLink": "https://drive.google.com/file/d/4n5o6p7q8r9s0t1u2/view",
-    "uploadedBy": "Niraj Kumar Verma"
-  },
+
   {
     "subjectName": "Data Communication",
     "dateOfUpload": "2024-10-07",
     "session": "2021-22",
     "branch": "BCA",
-    "semester": "4th",
+    "college": "SIT",
     "fileLink": "https://drive.google.com/file/d/5o6p7q8r9s0t1u2v3/view",
     "uploadedBy": "Pooja Raj"
   },
@@ -139,44 +59,18 @@
     "dateOfUpload": "2025-01-27",
     "session": "2022-23",
     "branch": "BCA",
-    "semester": "5th",
+    "college": "SIT",
     "fileLink": "https://drive.google.com/file/d/6p7q8r9s0t1u2v3w4/view",
     "uploadedBy": "Niraj Kumar Verma"
   },
-  {
-    "subjectName": "C++ Programming",
-    "dateOfUpload": "2024-11-03",
-    "session": "2020-21",
-    "branch": "BCA",
-    "semester": "2nd",
-    "fileLink": "https://drive.google.com/file/d/7q8r9s0t1u2v3w4x5/view",
-    "uploadedBy": "Ramesh Kumar"
-  },
-  {
-    "subjectName": "HTML & CSS",
-    "dateOfUpload": "2024-12-12",
-    "session": "2021-22",
-    "branch": "BCA",
-    "semester": "1st",
-    "fileLink": "https://drive.google.com/file/d/8r9s0t1u2v3w4x5y6/view",
-    "uploadedBy": "Niraj Kumar Verma"
-  },
+
   {
     "subjectName": "Theory of Computation",
     "dateOfUpload": "2025-03-25",
     "session": "2022-23",
     "branch": "BCA",
-    "semester": "5th",
+    "college": "SIT",
     "fileLink": "https://drive.google.com/file/d/9s0t1u2v3w4x5y6z7/view",
     "uploadedBy": "Sakshi Mehta"
-  },
-  {
-    "subjectName": "Cyber Security",
-    "dateOfUpload": "2025-09-01",
-    "session": "2023-24",
-    "branch": "BCA",
-    "semester": "6th",
-    "fileLink": "https://drive.google.com/file/d/0t1u2v3w4x5y6z7a8/view",
-    "uploadedBy": "Niraj Kumar Verma"
   }
 ]
